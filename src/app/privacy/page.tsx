@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "隐私政策 | Pozos Azules 旅行指南",
-  description: "Pozos Azules 旅行指南隐私政策",
+  title: "隐私政策 | Ingapirca 旅行指南",
+  description: "Ingapirca 旅行指南隐私政策",
 };
 
 export default function PrivacyPage() {
@@ -51,7 +51,7 @@ export default function PrivacyPage() {
             第三方服务
           </h2>
           <p style={{ lineHeight: "1.8", color: "var(--color-earth-soft)" }}>
-            我们的网站可能会使用第三方服务，例如谷歌地图（用于嵌入式地图和位置数据）、谷歌分析（用于流量分析）和 Unsplash（用于图片）。这些服务均有各自的隐私政策。
+            我们的网站可能会使用第三方服务，例如谷歌地图（用于嵌入式地图和位置数据）和 Unsplash（用于图片）。这些服务均有各自的隐私政策。
           </p>
         </section>
 
@@ -68,6 +68,13 @@ export default function PrivacyPage() {
             <li>反对治疗</li>
             <li>向监管机构提出投诉</li>
           </ul>
+        </section>
+
+        <section>
+          <h2>可选访问统计 / Optional analytics / Estadísticas opcionales</h2>
+          <p lang="zh">本站默认关闭 Google Analytics。只有主动允许后，Google 才会处理页面浏览和设备或浏览器信息，用于访问统计而非广告。你可随时在 <Link href="/cookies?lang=zh">Cookie 设置</Link>关闭统计。</p>
+          <p lang="en">Google Analytics is off by default. If you opt in, Google processes page visits and device or browser information for site analytics, not advertising. You can withdraw in <Link href="/cookies?lang=en">Cookie settings</Link>.</p>
+          <p lang="es">Google Analytics está desactivado por defecto. Si lo permites, Google procesa visitas y datos del dispositivo o navegador para medir el uso del sitio, no para publicidad. Puedes retirar tu permiso en la <Link href="/cookies?lang=es">configuración de cookies</Link>.</p>
         </section>
 
         <div style={{ marginTop: "3rem", paddingTop: "2rem", borderTop: "1px solid rgba(0,0,0,0.1)" }}>
